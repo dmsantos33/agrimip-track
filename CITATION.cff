@@ -3,8 +3,9 @@ message: "Se usar este programa, cite a versao que usou."
 title: "AGRIMIP Track: leitura de video de insetos em arena com disco foliar"
 type: software
 version: "6.3.0 (interface 0.6.0)"
-date-released: "2026-12-20"
+date-released: "2026-12-27"
 license: GPL-3.0-only
+repository-code: "https://github.com/dmsantos33/agrimip-track"
 authors:
   - family-names: "Santos"
     given-names: "Daniel"
