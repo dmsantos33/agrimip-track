@@ -1,0 +1,12 @@
+# Leitura de video (motor e programas de conferencia)
+numpy
+opencv-python
+pandas
+pyyaml
+openpyxl
+scipy
+matplotlib
+# Janela (interface)
+pillow
+# Treino de modelo (so para treinar)
+scikit-learn

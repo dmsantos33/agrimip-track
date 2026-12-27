@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se usar este programa, cite a versao que usou."
+title: "AGRIMIP Track: leitura de video de insetos em arena com disco foliar"
+type: software
+version: "6.3.0 (interface 0.6.0)"
+date-released: "2026-12-20"
+license: GPL-3.0-only
+authors:
+  - family-names: "Santos"
+    given-names: "Daniel"
+    affiliation: "Grupo AGRIMIP, Faculdade de Ciencias Agronomicas, UNESP, Botucatu, Brasil"
+keywords:
+  - insect behaviour
+  - video tracking
+  - Diaphorina citri
+  - leaf disc
+# Coautores, ORCID, endereco do repositorio e DOI entram quando forem definidos.

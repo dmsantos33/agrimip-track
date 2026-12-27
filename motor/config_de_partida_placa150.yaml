@@ -1,0 +1,137 @@
+# AGRIMIP Track: config de partida para placa de Petri de 150 mm com disco foliar.
+#
+# PONTO DE PARTIDA, NAO RESULTADO PRONTO. Sao os valores de leitura usados no
+# capitulo de placa de 150 mm do doutorado do autor (Diaphorina citri adulta,
+# disco foliar de 40 mm, 10 insetos por placa, camera de cima, 15 a 30 fps).
+# Em outra camera, outra luz, outro tamanho de placa ou outro inseto, confira
+# a leitura contra marcacao a mao antes de usar qualquer numero (MANUAL.md,
+# secao 8) e, quase sempre, treine um modelo seu.
+#
+# Por que existe um arquivo separado do config_de_partida.yaml: aquele e o da
+# arena de 60 mm. Na sessao de testes de 20/12/2026, quatro filmagens de placa
+# de 150 mm lidas com o config da arena de 60 mm detectaram 66% a 75% dos
+# insetos declarados; com estes valores, 86%. A diferenca vem sobretudo do
+# piso do limiar (8 aqui, 16 la), da memoria entre quadros (10 aqui, 60 la) e
+# da leitura de 1 quadro por segundo.
+#
+# As chaves que o config da tese nao trazia estao escritas com o valor padrao
+# do motor 6.3.0, que era o que valia naquela leitura. As medidas de tamanho e
+# distancia estao em mm; o motor converte para pixel em cada filmagem.
+# NAO traz geometria: as arenas saem do passo Arenas da janela (ou do comando
+# "arena"). Os quatro campos marcados com PREENCHER sao do SEU ensaio; a
+# janela preenche os tres primeiros a partir do projeto.
+#
+# Uso pela linha de comando:
+#   python agrimip_motor.py arena video.mp4 -c config_de_partida_placa150.yaml -o configs
+
+# ---- do seu ensaio (PREENCHER) ------------------------------------------
+diametro_placa_mm: null        # PREENCHER: diametro interno da placa, em mm (tese: 150)
+diametro_disco_mm: null        # PREENCHER: diametro do disco foliar, em mm (tese: 40)
+n_esperado: null               # PREENCHER: insetos por placa (tese: 10)
+classificador_npz: null        # PREENCHER: modelo (.npz); o da tese e modelos/dcitri-placa150-clf-1.npz
+
+# ---- escala --------------------------------------------------------------
+calibrar_escala_por: disco     # o disco e nitido mesmo quando a parede nao e
+escala_automatica: true        # mm_por_pixel sai do diametro declarado
+usar_escala_mm: true
+escala: 1.0
+termo_arena: placa
+termo_zona: disco
+
+# ---- amostragem no tempo -------------------------------------------------
+passo: 1
+intervalo_s: 1.0               # 1 quadro analisado por segundo
+fps_analise: null
+intervalo_passo_s: 0.0         # padrao do motor 6.3.0
+
+# ---- candidato -----------------------------------------------------------
+metodo_deteccao: blackhat
+inseto_escuro: true
+blackhat_kernel_mm: 4.0
+limiar: 18
+extensao_min: 0.35
+area_min_mm2: 1.0
+area_max_mm2: 25.0
+area_min_px: null             # vazios de proposito: o motor calcula pela escala
+area_max_px: null
+area_clf_min_mm2: null         # padrao do motor 6.3.0
+area_clf_max_mm2: null         # padrao do motor 6.3.0
+abertura: 3
+margem_px: 0
+margem_frac_raio: 0.985        # a faixa junto a parede fica dentro da leitura
+limiar_anel_disco_mm: 2.0
+limiar_por_arena: true
+limiar_k: 3.0
+limiar_piso: 8.0
+limiar_piso_disco: null        # padrao do motor 6.3.0
+limiar_suavizar_quadros: 0     # padrao do motor 6.3.0
+usar_fundo_estatico: true
+estatico_n_amostras: 120
+estatico_k: 2.5
+fundo_n_amostras: 60
+fundo_metodo: percentil
+fundo_percentil: 92
+
+# ---- inseto parado -------------------------------------------------------
+cena_inicio_min: 10.0
+cena_inicial_por_regiao: false # padrao do motor 6.3.0
+imovel_dif_com_sinal: false    # padrao do motor 6.3.0
+fixo_checa_classificador: null # padrao do motor 6.3.0
+
+# ---- classificador -------------------------------------------------------
+usar_classificador: true
+classificador_corte: 0.5       # o da tese; reavalie pela validacao do SEU treino
+classificador_corte_disco: null
+classificador_recorte_mm: 9.0
+
+# ---- ligacao entre quadros -----------------------------------------------
+dist_max_mm: 14.0
+desloc_min_mm: 0.47
+dist_max_px: null              # vazios de proposito: o motor calcula pela escala
+desloc_min_px: null
+memoria_quadros: 10
+limitar_ao_n: true
+travar_n: false
+tol_max_fator: null            # padrao do motor 6.3.0
+vaga_conta_perdidas: true      # padrao do motor 6.3.0
+suavizacao: 3
+
+# ---- medidas -------------------------------------------------------------
+vel_imovel: 0.5
+tempo_knockdown_s: 600.0
+tempo_congelado_s: 30.0
+area_percorrida_min_pct: 5.0
+grade_exploracao: 7
+amostra_seg_por_hora: 120.0
+amostra_seg_por_bloco: 10.0
+janela_curva_min: 5.0
+janela_min: 60.0               # medidas por hora (a janela calcula depois da leitura)
+janelar_acima_de_min: 60.0
+janelas_personalizadas: null
+ler_min: 0.0
+pular_min: 0.0
+janelas_calibracao: 0
+janela_calibracao_min: 10.0
+parar_se_config_incoerente: false
+
+# ---- mapas de calor ------------------------------------------------------
+mapa_celula_mm: 1.0
+mapa_suavizacao_mm: 2.5
+mapa_dpi: 600
+mapa_rampa: Blues
+mapa_percentil_escala: 99.5
+mapa_barra_mm: 20.0
+
+# ---- cortes do parecer (aba ACEITACAO), PROVISORIOS ----------------------
+# Cada corte e o pior valor observado em 33 leituras de 4 h de Diaphorina
+# citri em placa de 150 mm com disco foliar e 10 insetos por placa,
+# arredondado para fora. Nao dizem que a leitura e boa; quem diz e a
+# conferencia contra marcacao a mao (MANUAL.md, secao 8).
+parecer_trilhas_max: 90
+parecer_candidatos_max: 4.5
+parecer_teto_max_pct: 1.0
+parecer_visibilidade_min_pct: 0.7
+parecer_pareamento_min_pct: 40.0
+parecer_deteccao_min_pct: 40.0
+parecer_velocidade_razao_max: 120.0
+parecer_origem: "corte provisorio: pior valor em 33 leituras de referencia, placa de 150 mm (config de partida da placa de 150 mm)"

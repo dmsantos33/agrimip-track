@@ -1,0 +1,1010 @@
+{
+ "_idiomas": {
+  "pt": "Português",
+  "en": "English"
+ },
+ "titulo_janela": {
+  "pt": "AGRIMIP Track {programa} (interface {versao})",
+  "en": "AGRIMIP Track {programa} (interface {versao})"
+ },
+ "menu_arquivo": {
+  "pt": "Arquivo",
+  "en": "File"
+ },
+ "menu_novo": {
+  "pt": "Novo projeto...",
+  "en": "New project..."
+ },
+ "menu_abrir": {
+  "pt": "Abrir projeto...",
+  "en": "Open project..."
+ },
+ "menu_sair": {
+  "pt": "Sair",
+  "en": "Quit"
+ },
+ "menu_idioma": {
+  "pt": "Idioma",
+  "en": "Language"
+ },
+ "menu_ajuda": {
+  "pt": "Ajuda",
+  "en": "Help"
+ },
+ "menu_manual": {
+  "pt": "Abrir o manual",
+  "en": "Open the manual"
+ },
+ "menu_sobre": {
+  "pt": "Sobre",
+  "en": "About"
+ },
+ "sobre": {
+  "pt": "AGRIMIP Track, interface {versao}.\n\nLeitura de vídeo de insetos em arena com disco foliar. Feito e conferido com Diaphorina citri, para insetos que se movem pouco. Quem quiser usar com outro inseto cria a sua versão (veja o manual).\n\nA janela não tem algoritmo próprio: ela monta o projeto e chama o motor. Toda ação mostra a linha de comando equivalente.",
+  "en": "AGRIMIP Track, interface {versao}.\n\nVideo reading of insects in arenas with a leaf disc. Built and checked with Diaphorina citri, for insects that move little. To use it with another insect, create your own version (see the manual).\n\nThe window has no algorithm of its own: it builds the project and calls the engine. Every action shows the equivalent command line."
+ },
+ "sem_projeto": {
+  "pt": "Nenhum projeto aberto. Use Arquivo, Novo projeto ou Abrir projeto.",
+  "en": "No project open. Use File, New project or Open project."
+ },
+ "projeto_aberto": {
+  "pt": "Projeto: {nome}   |   {pasta}",
+  "en": "Project: {nome}   |   {pasta}"
+ },
+ "estado_parado": {
+  "pt": "Parado.",
+  "en": "Idle."
+ },
+ "estado_rodando": {
+  "pt": "Rodando {n} tarefa(s)...",
+  "en": "Running {n} task(s)..."
+ },
+ "estado_tarefa": {
+  "pt": "Rodando: {titulo}",
+  "en": "Running: {titulo}"
+ },
+ "estado_fim": {
+  "pt": "Terminou sem falhas.",
+  "en": "Finished with no failures."
+ },
+ "estado_fim_falhas": {
+  "pt": "Terminou com {n} falha(s). Veja o registro abaixo.",
+  "en": "Finished with {n} failure(s). See the log below."
+ },
+ "bt_parar": {
+  "pt": "Parar",
+  "en": "Stop"
+ },
+ "bt_copiar_comando": {
+  "pt": "Copiar o último comando",
+  "en": "Copy last command"
+ },
+ "log_parado": {
+  "pt": "[interrompido pelo usuário]",
+  "en": "[stopped by the user]"
+ },
+ "log_ok": {
+  "pt": "[ok] {titulo}",
+  "en": "[ok] {titulo}"
+ },
+ "log_falhou": {
+  "pt": "[FALHOU, código {codigo}] {titulo}",
+  "en": "[FAILED, code {codigo}] {titulo}"
+ },
+ "log_projeto_salvo": {
+  "pt": "Projeto salvo.",
+  "en": "Project saved."
+ },
+ "log_arenas_salvas": {
+  "pt": "Arenas de {nome} salvas ({n}).",
+  "en": "Arenas of {nome} saved ({n})."
+ },
+ "erro": {
+  "pt": "Erro",
+  "en": "Error"
+ },
+ "aviso": {
+  "pt": "Aviso",
+  "en": "Notice"
+ },
+ "sim": {
+  "pt": "sim",
+  "en": "yes"
+ },
+ "nao": {
+  "pt": "não",
+  "en": "no"
+ },
+ "abra_um_projeto": {
+  "pt": "Abra ou crie um projeto primeiro.",
+  "en": "Open or create a project first."
+ },
+ "selecione_filmagem": {
+  "pt": "Selecione ao menos uma filmagem na lista.",
+  "en": "Select at least one recording in the list."
+ },
+ "selecione_rodada": {
+  "pt": "Escolha a rodada e a filmagem.",
+  "en": "Choose the run and the recording."
+ },
+ "pergunta_sair_rodando": {
+  "pt": "Há uma leitura em andamento. Sair interrompe a leitura. Sair mesmo assim?",
+  "en": "A reading is in progress. Quitting stops it. Quit anyway?"
+ },
+ "pergunta_remover": {
+  "pt": "Tirar as filmagens selecionadas da tabela? Os vídeos e as leituras não são apagados.",
+  "en": "Remove the selected recordings from the table? Videos and readings are not deleted."
+ },
+ "dlg_pasta_projeto": {
+  "pt": "Pasta onde o projeto vai ficar",
+  "en": "Folder where the project will live"
+ },
+ "dlg_nome_projeto": {
+  "pt": "Nome curto do projeto (sem espaços):",
+  "en": "Short project name (no spaces):"
+ },
+ "dlg_grupo": {
+  "pt": "Grupo das filmagens selecionadas (por exemplo: Testemunha, A, B):",
+  "en": "Group of the selected recordings (for example: Control, A, B):"
+ },
+ "dlg_sessao": {
+  "pt": "Número da sessão das filmagens selecionadas:",
+  "en": "Session number of the selected recordings:"
+ },
+ "grupo_ensaio": {
+  "pt": "Ensaio",
+  "en": "Assay"
+ },
+ "grupo_filmagens": {
+  "pt": "Filmagens",
+  "en": "Recordings"
+ },
+ "grupo_leitura": {
+  "pt": "Leitura",
+  "en": "Reading"
+ },
+ "campo_titulo": {
+  "pt": "Título",
+  "en": "Title"
+ },
+ "campo_diametro_placa_mm": {
+  "pt": "Diâmetro da arena (mm)",
+  "en": "Arena diameter (mm)"
+ },
+ "campo_diametro_disco_mm": {
+  "pt": "Diâmetro do disco foliar (mm)",
+  "en": "Leaf disc diameter (mm)"
+ },
+ "campo_escala_por": {
+  "pt": "Escala calculada por",
+  "en": "Scale computed from"
+ },
+ "campo_n_esperado": {
+  "pt": "Insetos por arena",
+  "en": "Insects per arena"
+ },
+ "campo_n_arenas": {
+  "pt": "Arenas por vídeo",
+  "en": "Arenas per video"
+ },
+ "campo_cena_inicial_min": {
+  "pt": "Cena inicial (min)",
+  "en": "Initial scene (min)"
+ },
+ "campo_trecho_de_min": {
+  "pt": "Ler a partir do minuto",
+  "en": "Read from minute"
+ },
+ "campo_trecho_ate_min": {
+  "pt": "Ler até o minuto",
+  "en": "Read up to minute"
+ },
+ "campo_ordem_grupos": {
+  "pt": "Ordem dos grupos (separados por vírgula)",
+  "en": "Group order (comma separated)"
+ },
+ "campo_modelo": {
+  "pt": "Modelo de detecção (.npz)",
+  "en": "Detection model (.npz)"
+ },
+ "campo_rodada": {
+  "pt": "Rodada",
+  "en": "Run"
+ },
+ "dica_modelo": {
+  "pt": "O modelo é o classificador treinado para o seu inseto e a sua arena. A lista mostra os .npz das pastas modelos e _local\\modelos do aplicativo e das pastas modelos e versoes do projeto; escolha um e salve o projeto. Sem modelo a leitura só sai se você marcar, na tela Ler, que quer ler sem classificador.",
+  "en": "The model is the classifier trained for your insect and arena. The list shows the .npz files in the application's modelos and _local\\modelos folders and in the project's modelos and versoes folders; pick one and save the project. Without a model, reading only runs if you tick, on the Read screen, that you want to read without a classifier."
+ },
+ "bt_procurar": {
+  "pt": "Procurar...",
+  "en": "Browse..."
+ },
+ "bt_salvar_projeto": {
+  "pt": "Salvar projeto",
+  "en": "Save project"
+ },
+ "bt_adicionar_videos": {
+  "pt": "Adicionar vídeos...",
+  "en": "Add videos..."
+ },
+ "bt_definir_grupo": {
+  "pt": "Definir grupo...",
+  "en": "Set group..."
+ },
+ "bt_definir_sessao": {
+  "pt": "Definir sessão...",
+  "en": "Set session..."
+ },
+ "bt_alternar_usar": {
+  "pt": "Usar / não usar",
+  "en": "Use / skip"
+ },
+ "bt_remover": {
+  "pt": "Tirar da tabela",
+  "en": "Remove from table"
+ },
+ "col_usar": {
+  "pt": "Usar",
+  "en": "Use"
+ },
+ "col_sessao": {
+  "pt": "Sessão",
+  "en": "Session"
+ },
+ "col_grupo": {
+  "pt": "Grupo",
+  "en": "Group"
+ },
+ "col_nome": {
+  "pt": "Filmagem",
+  "en": "Recording"
+ },
+ "col_situacao": {
+  "pt": "Situação",
+  "en": "Status"
+ },
+ "col_item": {
+  "pt": "Item",
+  "en": "Item"
+ },
+ "col_valor": {
+  "pt": "Valor",
+  "en": "Value"
+ },
+ "col_criterio": {
+  "pt": "Critério",
+  "en": "Criterion"
+ },
+ "col_veredito": {
+  "pt": "Veredito",
+  "en": "Verdict"
+ },
+ "situacao_pronta": {
+  "pt": "pronta para ler ({n} arenas)",
+  "en": "ready to read ({n} arenas)"
+ },
+ "falta_video": {
+  "pt": "vídeo não encontrado",
+  "en": "video not found"
+ },
+ "falta_arenas": {
+  "pt": "arenas não marcadas",
+  "en": "arenas not marked"
+ },
+ "falta_n_arenas": {
+  "pt": "número de arenas diferente do declarado no projeto",
+  "en": "number of arenas differs from the project"
+ },
+ "falta_n_esperado": {
+  "pt": "falta o número de insetos por arena",
+  "en": "insects per arena missing"
+ },
+ "falta_diametro_disco": {
+  "pt": "falta o diâmetro do disco",
+  "en": "disc diameter missing"
+ },
+ "falta_diametro_placa": {
+  "pt": "falta o diâmetro da arena",
+  "en": "arena diameter missing"
+ },
+ "falta_disco_marcado": {
+  "pt": "há arena sem disco marcado",
+  "en": "an arena has no disc marked"
+ },
+ "falta_modelo": {
+  "pt": "falta o modelo de detecção",
+  "en": "detection model missing"
+ },
+ "falta_config": {
+  "pt": "A filmagem {nome} ainda não tem arenas marcadas.",
+  "en": "Recording {nome} has no arenas marked yet."
+ },
+ "falta_filmagem": {
+  "pt": "Escolha uma filmagem.",
+  "en": "Choose a recording."
+ },
+ "erro_amostragem": {
+  "pt": "Leitura por amostras pede os dois campos: a cada e ler.",
+  "en": "Sampled reading needs both fields: every and read."
+ },
+ "erro_comando": {
+  "pt": "Comando desconhecido: {comando}",
+  "en": "Unknown command: {comando}"
+ },
+ "erro_nome_repetido": {
+  "pt": "Há filmagens com o mesmo nome de arquivo: {nomes}. Renomeie um dos vídeos.",
+  "en": "Recordings share the same file name: {nomes}. Rename one of the videos."
+ },
+ "erro_ocupado": {
+  "pt": "Já há uma tarefa rodando. Espere terminar ou clique em Parar.",
+  "en": "A task is already running. Wait or click Stop."
+ },
+ "erro_projeto_existe": {
+  "pt": "Já existe um projeto em {pasta}. Use Abrir projeto.",
+  "en": "A project already exists in {pasta}. Use Open project."
+ },
+ "bt_detectar": {
+  "pt": "Detectar arenas (filmagem)",
+  "en": "Detect arenas (recording)"
+ },
+ "bt_detectar_todas": {
+  "pt": "Detectar em todas",
+  "en": "Detect in all"
+ },
+ "bt_nova_arena": {
+  "pt": "Nova arena",
+  "en": "New arena"
+ },
+ "bt_remover_arena": {
+  "pt": "Remover a arena selecionada",
+  "en": "Remove selected arena"
+ },
+ "bt_disco": {
+  "pt": "Pôr / tirar o disco",
+  "en": "Add / remove disc"
+ },
+ "bt_salvar_arenas": {
+  "pt": "Salvar arenas",
+  "en": "Save arenas"
+ },
+ "resumo_arenas": {
+  "pt": "{n} arenas, {d} com disco.",
+  "en": "{n} arenas, {d} with disc."
+ },
+ "dica_arenas": {
+  "pt": "Clique numa arena para selecionar. Arraste pelo meio para mover e pela borda para mudar o tamanho. O disco (tracejado) se ajusta do mesmo jeito. Salve antes de trocar de filmagem. A detecção ajusta a borda da placa pela razão entre os diâmetros da placa e do disco declarados no projeto: confira a imagem _arenas_ajuste.png na pasta configs.",
+  "en": "Click an arena to select it. Drag the middle to move, the edge to resize. The disc (dashed) is adjusted the same way. Save before switching recordings. Detection fits the dish edge using the ratio between the dish and disc diameters declared in the project: check the _arenas_ajuste.png image in the configs folder."
+ },
+ "op_traj": {
+  "pt": "arquivo de trajetórias",
+  "en": "trajectory file"
+ },
+ "op_segundos": {
+  "pt": "segundos do vídeo de conferência",
+  "en": "seconds of check video"
+ },
+ "op_n": {
+  "pt": "quantos quadros",
+  "en": "how many frames"
+ },
+ "op_inicio_min": {
+  "pt": "minuto inicial",
+  "en": "start minute"
+ },
+ "op_duracao_min": {
+  "pt": "duração (min)",
+  "en": "duration (min)"
+ },
+ "op_processos": {
+  "pt": "processos em paralelo",
+  "en": "parallel processes"
+ },
+ "op_calibrar": {
+  "pt": "janelas de calibração",
+  "en": "calibration windows"
+ },
+ "op_janela_min": {
+  "pt": "minutos por janela",
+  "en": "minutes per window"
+ },
+ "op_threads": {
+  "pt": "núcleos por processo",
+  "en": "cores per process"
+ },
+ "op_de": {
+  "pt": "ler a partir do minuto",
+  "en": "read from minute"
+ },
+ "op_ate": {
+  "pt": "ler até o minuto",
+  "en": "read up to minute"
+ },
+ "op_a_cada": {
+  "pt": "amostras: a cada (min)",
+  "en": "sampling: every (min)"
+ },
+ "op_ler": {
+  "pt": "amostras: ler (min)",
+  "en": "sampling: read (min)"
+ },
+ "op_amostra_no": {
+  "pt": "amostra no",
+  "en": "sample at"
+ },
+ "op_cena_inicio": {
+  "pt": "cena inicial (min)",
+  "en": "initial scene (min)"
+ },
+ "op_sem_mapas": {
+  "pt": "não gerar mapas de calor",
+  "en": "no heat maps"
+ },
+ "op_mapas_por_janela": {
+  "pt": "um mapa por janela",
+  "en": "one map per window"
+ },
+ "op_sem_classificador": {
+  "pt": "Ler sem classificador (só critério de área; não use para resultado final)",
+  "en": "Read without classifier (area criterion only; not for final results)"
+ },
+ "dica_leitura": {
+  "pt": "Campos vazios usam o que está no projeto. Todas as filmagens de uma rodada devem ser lidas com as mesmas opções. Depois de cada leitura, a janela calcula as medidas por hora (arquivo _por_placa_janelas), que entram em Medições. O teste de 10 minutos fica na tela Testar e começa depois da cena inicial.",
+  "en": "Empty fields use the project values. All recordings in a run must be read with the same options. After each reading, the window computes hourly measures (file _por_placa_janelas), which show up in Measures. The 10 minute test is on the Test screen and starts after the initial scene."
+ },
+ "bt_teste_10min": {
+  "pt": "Teste de 10 min (1 filmagem)",
+  "en": "10 min test (1 recording)"
+ },
+ "bt_ler_selecionadas": {
+  "pt": "Ler as selecionadas",
+  "en": "Read selected"
+ },
+ "bt_ler_todas": {
+  "pt": "Ler todas as marcadas",
+  "en": "Read all in use"
+ },
+ "filmagens_barradas": {
+  "pt": "Estas filmagens não entraram na leitura:",
+  "en": "These recordings were left out of the reading:"
+ },
+ "dica_parecer": {
+  "pt": "O parecer supõe leitura contínua. Em leitura por amostras a identidade recomeça a cada amostra, e os itens de trilha reprovam sem que haja problema.",
+  "en": "The verdict assumes continuous reading. In sampled reading identity restarts at each sample, and the track items fail without a real problem."
+ },
+ "bt_teto": {
+  "pt": "Teto de detecção",
+  "en": "Detection ceiling"
+ },
+ "bt_quadros": {
+  "pt": "Quadros de conferência",
+  "en": "Check frames"
+ },
+ "bt_folha": {
+  "pt": "Folha de recusados",
+  "en": "Rejected sheet"
+ },
+ "bt_parados": {
+  "pt": "Insetos parados",
+  "en": "Motionless insects"
+ },
+ "bt_video_conferencia": {
+  "pt": "Vídeo de conferência (60 s)",
+  "en": "Check video (60 s)"
+ },
+ "bt_abrir_pasta": {
+  "pt": "Abrir a pasta",
+  "en": "Open folder"
+ },
+ "dica_resultados": {
+  "pt": "Dois cliques abrem o arquivo. A planilha por_placa é a principal: a aba POR_PLACA vai para a estatística, com a arena como unidade.",
+  "en": "Double-click opens a file. The por_placa workbook is the main one: sheet POR_PLACA goes to the statistics, with the arena as the unit."
+ },
+ "dica_comandos": {
+  "pt": "Todos os comandos do motor, com todas as opções. Escolher um vídeo do projeto preenche o config e a saída. As opções que o comando não usa ficam desligadas.",
+  "en": "All engine commands, with every option. Choosing a project video fills in config and output. Options the command does not use are disabled."
+ },
+ "cmd_comando": {
+  "pt": "Comando",
+  "en": "Command"
+ },
+ "cmd_video": {
+  "pt": "Vídeo",
+  "en": "Video"
+ },
+ "cmd_config": {
+  "pt": "Config",
+  "en": "Config"
+ },
+ "cmd_saida": {
+  "pt": "Pasta de saída",
+  "en": "Output folder"
+ },
+ "cmd_opcoes": {
+  "pt": "Opções",
+  "en": "Options"
+ },
+ "bt_ver_comando": {
+  "pt": "Ver a linha de comando",
+  "en": "Show command line"
+ },
+ "bt_executar": {
+  "pt": "Executar",
+  "en": "Run"
+ },
+ "ajuda_info": {
+  "pt": "dados do vídeo e quantos quadros cada intervalo dá",
+  "en": "video data and frames per sampling interval"
+ },
+ "ajuda_arena": {
+  "pt": "acha as arenas e os discos e grava o config",
+  "en": "finds arenas and discs and writes the config"
+ },
+ "ajuda_fundo": {
+  "pt": "grava a imagem de fundo estimada",
+  "en": "writes the estimated background image"
+ },
+ "ajuda_rastrear": {
+  "pt": "lê o vídeo e grava as trajetórias",
+  "en": "reads the video and writes trajectories"
+ },
+ "ajuda_metricas": {
+  "pt": "calcula as tabelas a partir das trajetórias",
+  "en": "computes tables from trajectories"
+ },
+ "ajuda_conferir": {
+  "pt": "grava um vídeo curto com as detecções desenhadas",
+  "en": "writes a short video with detections drawn"
+ },
+ "ajuda_tudo": {
+  "pt": "rastrear e métricas em sequência",
+  "en": "tracking and metrics in sequence"
+ },
+ "ajuda_quadros": {
+  "pt": "exporta quadros do vídeo",
+  "en": "exports video frames"
+ },
+ "ajuda_trecho": {
+  "pt": "exporta um trecho do vídeo",
+  "en": "exports a video excerpt"
+ },
+ "campo_modelo_lista": {
+  "pt": "Modelos encontrados",
+  "en": "Models found"
+ },
+ "bt_atualizar_lista": {
+  "pt": "Atualizar lista",
+  "en": "Refresh list"
+ },
+ "onde_aplicativo": {
+  "pt": "pasta modelos do aplicativo",
+  "en": "application models folder"
+ },
+ "onde_local": {
+  "pt": "modelos locais, fora do GitHub",
+  "en": "local models, not on GitHub"
+ },
+ "onde_projeto": {
+  "pt": "pasta modelos do projeto",
+  "en": "project models folder"
+ },
+ "onde_versao": {
+  "pt": "versão congelada do projeto",
+  "en": "frozen version of the project"
+ },
+ "col_modelo": {
+  "pt": "Modelo",
+  "en": "Model"
+ },
+ "bt_definir_modelo": {
+  "pt": "Definir modelo...",
+  "en": "Set model..."
+ },
+ "dlg_modelo": {
+  "pt": "Modelo das filmagens selecionadas ({n}). \"Modelo do projeto\" volta ao modelo escolhido na tela Projeto.",
+  "en": "Model for the selected videos ({n}). \"Project model\" goes back to the model chosen on the Project screen."
+ },
+ "modelo_do_projeto": {
+  "pt": "Modelo do projeto",
+  "en": "Project model"
+ },
+ "falta_modelo_filmagem": {
+  "pt": "o modelo próprio desta filmagem não foi encontrado",
+  "en": "this video's own model was not found"
+ },
+ "bt_ok": {
+  "pt": "OK",
+  "en": "OK"
+ },
+ "bt_cancelar": {
+  "pt": "Cancelar",
+  "en": "Cancel"
+ },
+ "passo_projeto": {
+  "pt": "Projeto",
+  "en": "Project"
+ },
+ "passo_videos": {
+  "pt": "Vídeos",
+  "en": "Videos"
+ },
+ "passo_arenas": {
+  "pt": "Arenas",
+  "en": "Arenas"
+ },
+ "passo_treinar": {
+  "pt": "Treinar",
+  "en": "Train"
+ },
+ "passo_testar": {
+  "pt": "Testar",
+  "en": "Test"
+ },
+ "passo_ler": {
+  "pt": "Ler",
+  "en": "Read"
+ },
+ "passo_conferir": {
+  "pt": "Conferir",
+  "en": "Check"
+ },
+ "passo_medicoes": {
+  "pt": "Medições",
+  "en": "Measurements"
+ },
+ "passo_exportar": {
+  "pt": "Exportar",
+  "en": "Export"
+ },
+ "passo_comandos": {
+  "pt": "Comandos",
+  "en": "Commands"
+ },
+ "tela_projeto": {
+  "pt": "Os dados do ensaio: diâmetros, insetos por arena, trecho de leitura e modelo de detecção. Salve o projeto antes de seguir.",
+  "en": "The assay data: diameters, insects per arena, reading span and detection model. Save the project before moving on."
+ },
+ "tela_videos": {
+  "pt": "As filmagens do projeto, com grupo, sessão, papel e modelo de cada uma. O papel (treino, teste ou leitura) decide em que tela a filmagem aparece. A coluna Situação diz o que falta para a filmagem poder ser lida.",
+  "en": "The project recordings, with group, session, role and model of each. The role (training, test or reading) decides on which screen a recording shows. The Status column says what is missing before a recording can be read."
+ },
+ "tela_arenas": {
+  "pt": "Escolha uma filmagem, detecte as arenas e os discos e ajuste com o mouse: arrastar pelo meio move, pela borda muda o tamanho.",
+  "en": "Pick a recording, detect arenas and discs and adjust with the mouse: drag the middle to move, the edge to resize."
+ },
+ "tela_treinar": {
+  "pt": "Treino de um modelo para o seu inseto e a sua arena, em cinco passos. Só entram as filmagens com papel de treino; sem papel em nenhuma filmagem, entram todas as em uso.",
+  "en": "Training of a model for your insect and arena, in five steps. Only recordings with the training role are used; with no role on any recording, all recordings in use are."
+ },
+ "tela_testar": {
+  "pt": "Selecione uma filmagem de teste (ou sem papel) e leia 10 minutos numa rodada separada (nome da rodada com _teste). Confira o resultado antes da leitura longa. As opções são as da tela Ler.",
+  "en": "Select a test recording (or one with no role) and read 10 minutes in a separate run (run name with _teste). Check the result before the long reading. The options are those of the Read screen."
+ },
+ "tela_ler": {
+  "pt": "A leitura de verdade das filmagens de leitura (ou sem papel), depois do teste conferido.",
+  "en": "The actual reading of the reading recordings (or those with no role), after the test has been checked."
+ },
+ "tela_conferir": {
+  "pt": "Não use um número antes de olhar a leitura: parecer, teto de detecção, quadros de conferência, recusados e insetos parados.",
+  "en": "Do not use a number before looking at the reading: verdict, detection ceiling, check frames, rejected candidates and motionless insects."
+ },
+ "tela_medicoes": {
+  "pt": "Todas as arenas de uma rodada numa tabela só, com sessão e grupo de cada filmagem. Os valores do motor vêm da planilha por placa, sem recálculo; os insetos não localizados e os dois limites do disco são calculados aqui a partir deles.",
+  "en": "All arenas of a run in a single table, with session and group of each recording. The engine values come from the per-arena sheet, not recomputed; the insects not located and the two disc limits are computed here from them."
+ },
+ "tela_exportar": {
+  "pt": "A planilha da rodada (uma aba, uma linha por arena) e os arquivos de cada filmagem.",
+  "en": "The run workbook (one sheet, one row per arena) and the files of each recording."
+ },
+ "tela_comandos": {
+  "pt": "Para quem prefere a linha de comando.",
+  "en": "For those who prefer the command line."
+ },
+ "bt_ir_conferir": {
+  "pt": "Ir para Conferir",
+  "en": "Go to Check"
+ },
+ "bt_exportar_rodada": {
+  "pt": "Exportar a rodada (Excel, uma aba)",
+  "en": "Export the run (Excel, one sheet)"
+ },
+ "dica_exportar": {
+  "pt": "Grava <rodada>_medicoes.xlsx na pasta da rodada, com rodada, sessão, grupo e filmagem em cada linha e as medidas dos grupos marcados em Medições. A arena é a unidade para a estatística.",
+  "en": "Writes <rodada>_medicoes.xlsx in the run folder, with run, session, group and recording on each row and the measurements of the groups ticked in Measurements. The arena is the unit for statistics."
+ },
+ "medicoes_resumo": {
+  "pt": "{n} linhas de {f} filmagens",
+  "en": "{n} rows from {f} recordings"
+ },
+ "sem_medicoes": {
+  "pt": "Esta rodada ainda não tem medições por placa. Leia as filmagens antes.",
+  "en": "This run has no per-arena measurements yet. Read the recordings first."
+ },
+ "log_exportado": {
+  "pt": "Medições exportadas: {n} linhas em {caminho}",
+  "en": "Measurements exported: {n} rows to {caminho}"
+ },
+ "grupo_pendencias": {
+  "pt": "O que falta para ler (dois cliques levam ao passo)",
+  "en": "What is missing before reading (double click goes to the step)"
+ },
+ "pend_nada": {
+  "pt": "Nada pendente: as filmagens em uso podem ser lidas.",
+  "en": "Nothing pending: the recordings in use can be read."
+ },
+ "pend_campo": {
+  "pt": "Falta preencher no projeto: {campo}",
+  "en": "Missing in the project: {campo}"
+ },
+ "pend_sem_videos": {
+  "pt": "Nenhuma filmagem em uso na tabela.",
+  "en": "No recording in use in the table."
+ },
+ "pend_video": {
+  "pt": "{n} filmagem(ns) com o vídeo não encontrado.",
+  "en": "{n} recording(s) with the video not found."
+ },
+ "pend_arenas": {
+  "pt": "{n} filmagem(ns) sem arenas ou discos marcados por inteiro.",
+  "en": "{n} recording(s) without all arenas or discs marked."
+ },
+ "pend_modelo": {
+  "pt": "{n} filmagem(ns) sem modelo de detecção. Escolha um no Projeto ou treine um.",
+  "en": "{n} recording(s) without a detection model. Choose one in Project or train one."
+ },
+ "pend_sem_leitura": {
+  "pt": "Nenhuma filmagem em uso tem o papel de leitura.",
+  "en": "No recording in use has the reading role."
+ },
+ "col_papel": {
+  "pt": "Papel",
+  "en": "Role"
+ },
+ "bt_definir_papel": {
+  "pt": "Definir papel...",
+  "en": "Set role..."
+ },
+ "dlg_papel": {
+  "pt": "Papel das {n} filmagens selecionadas. O papel decide em que tela a filmagem aparece: treino só em Treinar, teste só em Testar, leitura só em Ler. Sem papel, ela aparece nas três.",
+  "en": "Role of the {n} selected recordings. The role decides on which screen a recording shows: training only in Train, test only in Test, reading only in Read. With no role it shows in all three."
+ },
+ "papel_nenhum": {
+  "pt": "sem papel",
+  "en": "no role"
+ },
+ "papel_treino": {
+  "pt": "treino",
+  "en": "training"
+ },
+ "papel_teste": {
+  "pt": "teste",
+  "en": "test"
+ },
+ "papel_leitura": {
+  "pt": "leitura",
+  "en": "reading"
+ },
+ "bt_copiar_sessao": {
+  "pt": "Copiar para a sessão",
+  "en": "Copy to the session"
+ },
+ "pergunta_copiar_sessao": {
+  "pt": "Salvar as arenas de {nome} e copiar para as outras filmagens da sessão {sessao}? As arenas que elas já têm são substituídas.",
+  "en": "Save the arenas of {nome} and copy them to the other recordings of session {sessao}? The arenas they already have are replaced."
+ },
+ "log_arenas_copiadas": {
+  "pt": "Arenas copiadas para {n} filmagens: {nomes}",
+  "en": "Arenas copied to {n} recordings: {nomes}"
+ },
+ "copia_tamanho_diferente": {
+  "pt": "não copiado: o tamanho da imagem é diferente",
+  "en": "not copied: the image size is different"
+ },
+ "erro_copia_sem_sessao": {
+  "pt": "A filmagem {nome} está sem sessão. Defina a sessão em Vídeos para copiar as arenas.",
+  "en": "Recording {nome} has no session. Set the session in Videos to copy the arenas."
+ },
+ "parecer_nao_localizados": {
+  "pt": "insetos não localizados por quadro (média das arenas e % dos declarados)",
+  "en": "insects not located per frame (mean of arenas and % of declared)"
+ },
+ "campo_grupos_medidas": {
+  "pt": "Medidas:",
+  "en": "Measurements:"
+ },
+ "grupo_med_deslocamento": {
+  "pt": "Deslocamento",
+  "en": "Movement"
+ },
+ "grupo_med_parada": {
+  "pt": "Parada",
+  "en": "Stillness"
+ },
+ "grupo_med_disco_parede": {
+  "pt": "Disco e parede",
+  "en": "Disc and wall"
+ },
+ "grupo_med_qualidade": {
+  "pt": "Qualidade da leitura",
+  "en": "Reading quality"
+ },
+ "dica_medicoes": {
+  "pt": "Os grupos marcados valem para a tabela e para a exportação. O disco sai como dois limites: o inferior conta os insetos vistos sobre o disco; o superior soma a eles os insetos não localizados. O número real fica entre os dois.",
+  "en": "The ticked groups apply to the table and to the export. The disc comes as two limits: the lower one counts the insects seen on the disc; the upper one adds the insects not located. The real number lies between the two."
+ },
+ "campo_conjunto": {
+  "pt": "Conjunto de treino",
+  "en": "Training set"
+ },
+ "bt_tr_pasta": {
+  "pt": "Abrir a pasta do conjunto",
+  "en": "Open the set folder"
+ },
+ "tr_passo_quadros": {
+  "pt": "Sortear os quadros",
+  "en": "Draw the frames"
+ },
+ "tr_passo_marcar": {
+  "pt": "Marcar às cegas (abre a página)",
+  "en": "Blind marking (opens the page)"
+ },
+ "tr_passo_extrair": {
+  "pt": "Extrair os candidatos",
+  "en": "Extract the candidates"
+ },
+ "tr_passo_treinar": {
+  "pt": "Treinar e validar",
+  "en": "Train and validate"
+ },
+ "tr_passo_congelar": {
+  "pt": "Congelar a versão",
+  "en": "Freeze the version"
+ },
+ "campo_tr_instantes": {
+  "pt": "instantes por filmagem",
+  "en": "instants per recording"
+ },
+ "op_tr_refazer": {
+  "pt": "sortear de novo (a marcação feita deixa de valer)",
+  "en": "draw again (the marking done no longer applies)"
+ },
+ "bt_tr_trazer": {
+  "pt": "Trazer o marcacao.csv...",
+  "en": "Bring marcacao.csv..."
+ },
+ "op_tr_partir": {
+  "pt": "aprimorar o modelo do projeto",
+  "en": "improve the project model"
+ },
+ "campo_tr_nome": {
+  "pt": "nome da versão",
+  "en": "version name"
+ },
+ "campo_tr_corte": {
+  "pt": "corte",
+  "en": "cut-off"
+ },
+ "op_tr_rascunho": {
+  "pt": "guardar como rascunho se não passar",
+  "en": "keep as draft if it fails"
+ },
+ "campo_tr_autor": {
+  "pt": "Autor",
+  "en": "Author"
+ },
+ "campo_tr_especie": {
+  "pt": "Espécie",
+  "en": "Species"
+ },
+ "campo_tr_estagio": {
+  "pt": "Estágio",
+  "en": "Stage"
+ },
+ "col_tr_corte": {
+  "pt": "Corte",
+  "en": "Cut-off"
+ },
+ "col_tr_recall": {
+  "pt": "Recall",
+  "en": "Recall"
+ },
+ "col_tr_precisao": {
+  "pt": "Precisão",
+  "en": "Precision"
+ },
+ "col_tr_recall_disco": {
+  "pt": "Recall no disco",
+  "en": "Recall on disc"
+ },
+ "col_tr_recall_borda": {
+  "pt": "Recall na borda",
+  "en": "Recall on edge"
+ },
+ "col_tr_recall_chao": {
+  "pt": "Recall no chão",
+  "en": "Recall on floor"
+ },
+ "col_tr_dif_recall_grupos": {
+  "pt": "Diferença entre grupos",
+  "en": "Difference between groups"
+ },
+ "dica_treino": {
+  "pt": "Cada passo só libera depois do anterior. A marcação é cega: a página mostra só um código, sem o nome da filmagem nem o grupo. Depois de marcar, baixe o marcacao.csv na página e traga para cá. O nome da versão usa minúsculas, números e hífen, por exemplo meuinseto-disco-clf-1. A versão congelada aparece na lista de modelos do Projeto.",
+  "en": "Each step unlocks only after the previous one. Marking is blind: the page shows only a code, with no recording name or group. After marking, download marcacao.csv on the page and bring it here. The version name uses lower case, numbers and hyphen, for example myinsect-disc-clf-1. The frozen version shows in the model list in Project."
+ },
+ "tr_filmagens": {
+  "pt": "Filmagens que entram no treino ({n}): {nomes}",
+  "en": "Recordings used for training ({n}): {nomes}"
+ },
+ "tr_feito": {
+  "pt": "feito",
+  "en": "done"
+ },
+ "tr_a_fazer": {
+  "pt": "a fazer",
+  "en": "to do"
+ },
+ "tr_travado": {
+  "pt": "espera o passo anterior",
+  "en": "waits for the previous step"
+ },
+ "tr_resumo": {
+  "pt": "Último treino: {filmagens} filmagens, {insetos} insetos marcados, {candidatos} candidatos. Corte sugerido: {corte}. Teto de recall: {teto}. Validação fora da dobra, por corte:",
+  "en": "Last training: {filmagens} recordings, {insetos} marked insects, {candidatos} candidates. Suggested cut-off: {corte}. Recall ceiling: {teto}. Out-of-fold validation, by cut-off:"
+ },
+ "log_tr_pagina": {
+  "pt": "Página de marcação: {caminho}. Marque os pares, baixe o marcacao.csv e traga pelo botão ao lado (pasta do conjunto: {pasta}).",
+  "en": "Marking page: {caminho}. Mark the pairs, download marcacao.csv and bring it with the button beside (set folder: {pasta})."
+ },
+ "log_tr_marcacao": {
+  "pt": "Marcação guardada em {caminho}",
+  "en": "Marking stored in {caminho}"
+ },
+ "erro_tr_sem_filmagens": {
+  "pt": "Nenhuma filmagem em uso tem o papel de treino. Defina o papel em Vídeos.",
+  "en": "No recording in use has the training role. Set the role in Videos."
+ },
+ "erro_tr_sem_arenas": {
+  "pt": "Há filmagem de treino sem arenas marcadas. Marque as arenas antes de sortear os quadros.",
+  "en": "A training recording has no arenas marked. Mark the arenas before drawing the frames."
+ },
+ "erro_tr_ordem": {
+  "pt": "Este passo do treino pede o anterior. Siga a ordem da tela.",
+  "en": "This training step needs the previous one. Follow the order on the screen."
+ },
+ "erro_tr_nome": {
+  "pt": "Falta o nome da versão.",
+  "en": "The version name is missing."
+ },
+ "bt_tr_seguida": {
+  "pt": "Rodar 3, 4 e 5 em seguida",
+  "en": "Run 3, 4 and 5 in a row"
+ },
+ "campo_ponto_de_partida": {
+  "pt": "Ponto de partida",
+  "en": "Starting config"
+ },
+ "campo_classificador_corte": {
+  "pt": "Corte do classificador",
+  "en": "Classifier cut-off"
+ },
+ "campo_classificador_corte_disco": {
+  "pt": "Corte no disco",
+  "en": "Cut-off on the disc"
+ },
+ "log_partida": {
+  "pt": "[projeto] config de partida em uso: {arquivo}",
+  "en": "[project] starting config in use: {arquivo}"
+ },
+ "log_interrompido": {
+  "pt": "[interrompido pelo usuário] {titulo}",
+  "en": "[stopped by the user] {titulo}"
+ },
+ "estado_interrompido": {
+  "pt": "Interrompido pelo usuário.",
+  "en": "Stopped by the user."
+ },
+ "bt_serie": {
+  "pt": "Série completa",
+  "en": "Full time series"
+ }
+}

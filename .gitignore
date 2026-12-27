@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Videos e saidas de leitura: nao vao para o repositorio
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.mts
+leituras/
+configs/
+treino/
+saida/
+
+# Anotacoes locais do autor
+_local/

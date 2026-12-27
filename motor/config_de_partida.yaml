@@ -1,0 +1,82 @@
+# AGRIMIP Track: config de partida para insetos que se movem pouco, em arena com disco foliar.
+#
+# Sao os valores de leitura ajustados e conferidos contra marcacao a mao em
+# Diaphorina citri (adulto, cerca de 3 mm). Para outro inseto, reveja os
+# tamanhos e os tempos: a lista esta no README.md, em "O que esta preso ao
+# psilideo". Crie uma versao sua em vez de alterar esta.
+# NAO traz geometria nem tamanho: as arenas saem do comando "arena" e os
+# diametros e o numero de insetos sao do SEU ensaio. Preencha os quatro campos
+# marcados com PREENCHER antes de ler.
+#
+# Uso:
+#   python agrimip_motor.py arena video.mp4 -c config_de_partida.yaml -o configs
+#
+# Os cortes do classificador e os pisos do limiar sao os da leitura de
+# Diaphorina citri conferida contra marcacao a mao. Este pacote nao traz modelo:
+# com modelo treinado por voce, reavalie os cortes pela tabela
+# validacao_por_corte.csv do treino (manual, secao 8).
+
+# ---- do seu ensaio (PREENCHER) ------------------------------------------
+diametro_placa_mm: null        # PREENCHER: diametro interno da arena, em mm
+diametro_disco_mm: null        # PREENCHER: diametro do disco foliar, em mm
+n_esperado: null               # PREENCHER: insetos por arena
+classificador_npz: null        # PREENCHER: arquivo do modelo (.npz)
+
+# ---- escala --------------------------------------------------------------
+calibrar_escala_por: disco     # o disco e nitido mesmo quando a parede nao e
+escala_automatica: true        # mm_por_pixel sai do diametro declarado
+termo_arena: placa
+termo_zona: disco
+
+# ---- amostragem no tempo -------------------------------------------------
+fps_analise: 2.0               # 2 quadros analisados por segundo
+intervalo_passo_s: 1.0         # deslocamento medido em passos de 1 s
+
+# ---- candidato -----------------------------------------------------------
+area_min_mm2: 1.0
+area_max_mm2: 25.0
+area_clf_min_mm2: 0.75
+area_clf_max_mm2: 5.6
+abertura: 3
+margem_px: 0
+margem_frac_raio: 0.985        # a faixa junto a parede fica dentro da leitura
+limiar_anel_disco_mm: 2.0      # a borda do disco nao entra na estatistica do limiar
+limiar_piso: 16
+limiar_piso_disco: 10
+limiar_suavizar_quadros: 10
+
+# ---- inseto parado -------------------------------------------------------
+cena_inicio_min: 10.0          # cena de referencia nos 10 primeiros minutos
+cena_inicial_por_regiao: true
+imovel_dif_com_sinal: true
+fixo_checa_classificador: 0.5  # objeto fixo com cara de inseto volta para a leitura
+
+# ---- classificador -------------------------------------------------------
+usar_classificador: true
+classificador_corte: 0.4
+classificador_corte_disco: 0.2
+
+# ---- ligacao entre quadros -----------------------------------------------
+memoria_quadros: 60
+tol_max_fator: 2.0
+vaga_conta_perdidas: false
+
+# ---- cortes do parecer (aba ACEITACAO), PROVISORIOS ----------------------
+# O painel original vem de rastreamento com identidade e reprova leituras em
+# que a identidade se perde a cada poucos segundos, caso do psilideo. Ate o
+# programa fechar, cada corte e o pior valor observado em 33 leituras de 4 h de
+# Diaphorina citri em placa de 150 mm com disco foliar e 10 insetos por placa,
+# arredondado para fora: o parecer reprova o que for pior do que todas elas.
+# O corte do teto do salto ficou no valor original, que essas leituras ja
+# cumprem com folga. Isso nao diz que a leitura e boa; quem diz e a conferencia
+# contra marcacao a mao (manual, secao 8). Os cortes dependem da bancada:
+# arena menor ou menos insetos por arena dao numeros piores, e um projeto pode
+# trazer os seus proprios cortes no config.
+parecer_trilhas_max: 90
+parecer_candidatos_max: 4.5
+parecer_teto_max_pct: 1.0
+parecer_visibilidade_min_pct: 0.7
+parecer_pareamento_min_pct: 40.0
+parecer_deteccao_min_pct: 40.0
+parecer_velocidade_razao_max: 120.0
+parecer_origem: "corte provisorio: pior valor em 33 leituras de referencia, placa de 150 mm (config de partida)"
